@@ -1,0 +1,6 @@
+NAME='steamawards'
+VERSION='1.0.0'
+PREFIX='Steam Awards ·'
+DESCRIPTION='Автовыдача наград Steam через PointsHUB и автоподнятие лотов.'
+AUTHORS=''
+LINKS='https://api.buysteampoints.com/docs'
